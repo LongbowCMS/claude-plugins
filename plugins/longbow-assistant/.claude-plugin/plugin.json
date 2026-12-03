@@ -1,0 +1,7 @@
+{
+  "name": "longbow-assistant",
+  "description": "Ask Longbow One what needs attention: a morning brief, a one-case summary, records requests waiting too long, a demand readiness check, a workers' comp benefit figures check, a conflict screen for a new caller, read-only questions across your own cases, statutes and calendar, and draft letters kept in Longbow for a person to review.",
+  "version": "0.1.0",
+  "author": { "name": "Longbow CMS" },
+  "keywords": ["legal", "case-management", "personal-injury", "workers-comp"]
+}

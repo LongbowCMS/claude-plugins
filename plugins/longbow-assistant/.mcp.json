@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "longbow": {
+      "type": "http",
+      "url": "https://longbow1.longbowcms.net/api/agent/mcp",
+      "headers": {
+        "Authorization": "Bearer ${LONGBOW_ASSISTANT_TOKEN}"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "longbow",
+  "owner": { "name": "Longbow CMS", "email": "support@longbowcms.com" },
+  "plugins": [
+    {
+      "name": "longbow-assistant",
+      "source": "./plugins/longbow-assistant",
+      "description": "Conversational assistant over your firm's Longbow One data",
+      "category": "productivity"
+    }
+  ]
+}
